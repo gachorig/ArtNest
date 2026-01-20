@@ -1,0 +1,23 @@
+{
+    "compilerOptions": {
+        "target": "ESNext",
+        "module": "commonjs",
+        "outDir": "../dist-electron",
+        "rootDir": "../",
+        "strict": true,
+        "esModuleInterop": true,
+        "skipLibCheck": true,
+        "forceConsistentCasingInFileNames": true,
+        "baseUrl": ".",
+        "paths": {
+            "@/*": [
+                "../*"
+            ]
+        }
+    },
+    "include": [
+        "main.ts",
+        "preload.ts",
+        "../database/**/*.ts"
+    ]
+}
